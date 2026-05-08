@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Academy | Premium Online Courses</title>
+    <meta name="description" content="Master the most in-demand skills with Lumina Academy's premium online courses in Web Development, UI/UX, and AI.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="container">
+            <div class="logo">
+                <span class="gradient-text">Lumina</span> Academy
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline nav-action-btn">Log In</a>
+                <a href="login.html" class="btn btn-primary nav-action-btn">Sign In</a>
+                <button id="cart-toggle" class="icon-button">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    <span id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg-blobs">
+                <div class="blob blob-1"></div>
+                <div class="blob blob-2"></div>
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="fade-in">Illuminate Your <br><span class="gradient-text">Future Career</span></h1>
+                    <p class="fade-in-delay">Join 50,000+ students mastering world-class skills with industry experts. Start your journey today.</p>
+                    <div class="hero-btns fade-in-delay">
+                        <a href="#courses" class="btn btn-primary">Browse Courses</a>
+                        <a href="#about" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="courses-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our <span class="gradient-text">Featured Courses</span></h2>
+                    <p>Curated paths to help you reach your goals</p>
+                </div>
+                
+                <div class="course-grid" id="course-container">
+                    <!-- Courses will be injected here by JS -->
+                    <div class="loader"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About <span class="gradient-text">Lumina Academy</span></h2>
+                    <p>Curating premium learning experiences that help students launch modern careers with confidence.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <h3>Our Mission</h3>
+                        <p>To make advanced technology education welcoming, inspiring, and outcome-driven for every learner.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Our Approach</h3>
+                        <p>We combine expert-led lessons, real-world projects, and supportive guidance for measurable growth.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Why Choose Us</h3>
+                        <p>Flexible online learning, industry-approved content, and a community that helps you stay motivated.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section id="impact" class="impact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Proven <span class="gradient-text">Outcomes</span></h2>
+                    <p>Real results for learners who choose Lumina Academy.</p>
+                </div>
+                <div class="impact-grid">
+                    <div class="impact-card">
+                        <span class="impact-number">52k+</span>
+                        <p>Enrolled learners across our course catalog</p>
+                    </div>
+                    <div class="impact-card">
+                        <span class="impact-number">18k+</span>
+                        <p>Certified graduates who completed training successfully</p>
+                    </div>
+                    <div class="impact-card">
+                        <span class="impact-number">8k+</span>
+                        <p>Placed in top-tier companies after program completion</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <aside id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Cart items will be injected here -->
+            <p class="empty-msg">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total">
+                <span>Total:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-block">Checkout Now</button>
+        </div>
+    </aside>
+
+    <div id="overlay" class="overlay"></div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo"><span class="gradient-text">Lumina</span> Academy</div>
+                    <p>Building the future of education through technology and community.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="#">Courses</a></li>
+                        <li><a href="#">Mentors</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lumina Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
